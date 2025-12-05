@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amy Bowling | Official Home Page</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        .hero-bg {
+            background-color: #3b82f6; /* Blue 500 */
+            background-image: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Name -->
+                <a href="#" class="text-2xl font-extrabold text-gray-900 tracking-tight hover:text-blue-600 transition duration-300">
+                    Amy Bowling
+                </a>
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-300">About</a>
+                    <a href="#work" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-300">Portfolio</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-300">Connect</a>
+                </nav>
+                <!-- Placeholder for Mobile Menu Icon (Hidden on Desktop) -->
+                <button class="md:hidden p-2 rounded-md text-gray-500 hover:bg-gray-100 hover:text-gray-700 transition duration-300">
+                    <!-- Icon placeholder (e.g., Hamburger SVG) -->
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-bg py-20 sm:py-32 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <!-- Profile Image Placeholder (Use a URL for a real image) -->
+                <img 
+                    src="https://placehold.co/150x150/ffffff/000000?text=AB" 
+                    alt="Amy Bowling Profile Photo" 
+                    class="w-32 h-32 rounded-full mx-auto mb-6 shadow-xl border-4 border-white object-cover"
+                    onerror="this.onerror=null; this.src='https://placehold.co/150x150/60a5fa/ffffff?text=Amy+B'"
+                >
+                <h1 class="text-5xl sm:text-6xl font-extrabold mb-4 leading-tight">
+                    Hello, I'm Amy Bowling
+                </h1>
+                <p class="text-xl sm:text-2xl font-light mb-8 max-w-3xl mx-auto">
+                    A dedicated professional specializing in **[Your Field/Expertise]**. Transforming ideas into high-impact **[Projects/Results]**.
+                </p>
+                <!-- Call to Action Button -->
+                <a href="#work" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-blue-800 bg-white hover:bg-blue-50 transition duration-300 transform hover:scale-105">
+                    Explore My Portfolio
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center">
+                    <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">Who I Am</h2>
+                    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                        A Passion for [Core Value or Industry]
+                    </p>
+                    <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                        I bring [Number] years of experience in [Industry/Role], focusing on [Key Areas like Innovation, Strategy, or Design]. My work is driven by a commitment to [Specific Goal, e.g., clarity, efficiency, user experience].
+                    </p>
+                </div>
+
+                <div class="mt-10">
+                    <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-3 md:gap-x-8 md:gap-y-10">
+                        <!-- Feature 1 -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
+                                    <!-- Icon: Lightbulb -->
+                                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 11.5v5.5m0 0v1.5a1.5 1.5 0 01-3 0V17m3 0a1.5 1.5 0 013 0v1.5a1.5 1.5 0 01-3 0V17m0 0H9.663m4.673 0H12m-2.337-5.5h-1.334m-2.333 0H8m2.337 0h1.334m2.333 0h1.333M6.33 11.5H5a1 1 0 01-1-1v-2a1 1 0 011-1h1.33l-1.666-3.333L6.33 4h11.34l-1.666 3.333H19a1 1 0 011 1v2a1 1 0 01-1 1h-1.33l-1.666 3.333L16.33 17h-8.666l-1.666-3.333z"></path></svg>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Strategic Vision</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                Defining clear roadmaps and anticipating industry trends to drive long-term success.
+                            </dd>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
+                                    <!-- Icon: Code -->
+                                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Technical Excellence</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                Utilizing the latest tools and technologies to deliver robust and scalable solutions.
+                            </dd>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
+                                    <!-- Icon: User Check -->
+                                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 0012 21a12.001 12.001 0 008.618-3.016z"></path></svg>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Client Focus</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                Dedicated to understanding and exceeding client expectations through clear communication.
+                            </dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Work/Portfolio Teaser Section -->
+        <section id="work" class="py-16 sm:py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-extrabold text-gray-900 text-center mb-12 sm:mb-16">
+                    Recent Highlighted Work
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Project Card 1 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                        <img class="h-48 w-full object-cover" src="https://placehold.co/600x400/10b981/ffffff?text=Project+Alpha" alt="Project Alpha Thumbnail">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">Project Title Alpha</h4>
+                            <p class="text-gray-600 text-sm">A strategic redesign of a major e-commerce platform, leading to a 20% increase in conversion rates.</p>
+                            <a href="#" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium text-sm">View Details &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Project Card 2 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                        <img class="h-48 w-full object-cover" src="https://placehold.co/600x400/f59e0b/ffffff?text=System+Beta" alt="System Beta Thumbnail">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">System Title Beta</h4>
+                            <p class="text-gray-600 text-sm">Developed a proprietary internal data visualization tool for real-time performance tracking.</p>
+                            <a href="#" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium text-sm">View Details &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Project Card 3 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                        <img class="h-48 w-full object-cover" src="https://placehold.co/600x400/ef4444/ffffff?text=Case+Study+Gamma" alt="Case Study Gamma Thumbnail">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">Case Study Gamma</h4>
+                            <p class="text-gray-600 text-sm">Conducted in-depth market research and provided strategic recommendations for a new product launch.</p>
+                            <a href="#" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium text-sm">View Details &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Callout Section -->
+        <section id="contact" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    Ready to collaborate?
+                </h2>
+                <p class="mt-4 text-xl text-gray-500 max-w-2xl mx-auto">
+                    Whether you have a project in mind, a partnership opportunity, or just want to say hello, feel free to reach out.
+                </p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="mailto:amy@example.com" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-blue-600 hover:bg-blue-700 transition duration-300 transform hover:scale-105">
+                        Send an Email
+                    </a>
+                    <a href="#" class="inline-flex items-center justify-center px-6 py-3 border-2 border-blue-600 text-base font-medium rounded-full shadow-lg text-blue-600 bg-white hover:bg-blue-50 transition duration-300 transform hover:scale-105">
+                        Connect on LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm">
+                &copy; 2025 Amy Bowling. All rights reserved. | Built with 💙 and Tailwind CSS.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
